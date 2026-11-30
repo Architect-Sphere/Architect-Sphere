@@ -9,7 +9,7 @@ As a Principal Software Engineer and .NET Solution Architect, I bring 16+ years 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="50" height="50" alt=".NET" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="50" height="50" alt="Angular" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="75" height="50" alt="AWS" />
+  <img src="https://skillicons.dev/icons?i=aws" width="75" height="50" alt="AWS" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50" height="50" alt="Azure" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50" alt="Docker" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="50" height="50" alt="Kubernetes" />
@@ -189,9 +189,9 @@ As a Principal Software Engineer and .NET Solution Architect, I bring 16+ years 
 
 ## 📫 Connect With Me
 
-**GitHub** → [@rohitrawal-git](https://github.com/rohitrawal-git)  
+**GitHub** → [@architecture-sphere](https://github.com/Architect-Sphere)  
 **LinkedIn** → [Rohit Kumar Rawal](https://www.linkedin.com/in/rohitkumarrawal/)  
-**Email** → rohitrawalit@gmail.com
+**Email** → rohitrawal.tech@gmail.com
 
 ---
 
